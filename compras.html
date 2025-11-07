@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Compras | Recetas Deliciosas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Recetas Deliciosas</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="recetas.html">Recetas</a></li>
+                <li><a href="compras.html" class="active">Lista de Compras</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contenido">
+        <h2> Lista de Compras</h2>
+        <p>Agrega tus ingredientes, márcalos como comprados y organízate fácilmente.</p>
+
+        <div class="lista-container">
+            <input type="text" id="itemInput" placeholder="Escribe un ingrediente..." />
+            <button id="addBtn" class="btn">Agregar</button>
+
+            <ul id="lista"></ul>
+
+            <p id="contador" class="contador"></p>
+        </div>
+    </main>
+
+
+    <!-- Se conecta el archivo JavaScript externo -->
+    <script src="script.js"></script>
+</body>
+</html>
